@@ -1,7 +1,35 @@
-.DS_Store
+# Byte-compiled / optimized files
 __pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / IDEs
 .vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
 .DS_Store
-__pycache__/
-.venv*/
-.venv*/
+Thumbs.db
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
